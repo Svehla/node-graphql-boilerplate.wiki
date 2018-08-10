@@ -44,7 +44,7 @@ These are the technologies & libraries we used, and we believe in.
 * [JWT, Passport, bcrypt](Stack#why-jwt)
 * [PostgreSQL + Sequelize ORM](Stack#why-postgres--sequelize)
 * [Typescript + TSLint](Stack#why-typescript--tslint)
-* [Mocha + Chai, Sinon, Istanbul(nyc)](Stack#why-mocha)
+* [Mocha + Chai, Sinon, Istanbul(nyc)](Stack#why-mocha--chai-sinon-istanbul)
 * [Ramda + Ramda Adjunct](Stack#why-ramda--ramda-adjunct)
 * [Nodemon, Yarn](Stack#why-nodemon-yarn)
 
