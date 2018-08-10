@@ -38,15 +38,15 @@ All set.
 
 ## Stack
 These are the technologies & libraries we used, and we believe in.
-* [NodeJS + Express](Stack#why-nodejs-+-express?)
-* GraphQL + Relay
-* Docker
-* JWT, Passport, bcrypt
-* PostgreSQL + Sequelize ORM
-* Typescript + TSLint
-* Mocha + Chai, Sinon, Istanbul(nyc)
-* Ramda + Ramda Adjunct
-* Nodemon, Yarn
+* [NodeJS + Express](Stack#why-nodejs--express)
+* [GraphQL + Relay](Stack#why-graphql--relay)
+* [Docker](Stack#why-docker)
+* [JWT, Passport, bcrypt](Stack#why-jwt)
+* [PostgreSQL + Sequelize ORM](Stack#why-postgres--sequelize)
+* [Typescript + TSLint](Stack#why-typescript--tslint)
+* [Mocha + Chai, Sinon, Istanbul(nyc)](Stack#why-mocha)
+* [Ramda + Ramda Adjunct](Stack#why-ramda--ramda-adjunct)
+* [Nodemon, Yarn](Stack#why-nodemon-yarn)
 
 ## Features
 * File structure
