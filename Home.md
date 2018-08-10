@@ -38,7 +38,7 @@ All set.
 
 ## Stack
 These are the technologies & libraries we used, and we believe in.
-* Node + Express
+* [NodeJS + Express](Stack#why-nodejs-+-express?)
 * GraphQL + Relay
 * Docker
 * JWT, Passport, bcrypt
