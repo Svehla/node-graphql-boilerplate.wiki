@@ -15,4 +15,13 @@ We used Apollo, dont worry, it is the best starting point, but after discovering
 
 ## Why Docker?
 Docker is quite new technology, that we feel part of community isnt used to it, because is unnecessary/not needed when developing alone and requires a lot of knowledge & configuration -> another reason why we've decided to start this boilerplate.
-Dont take that too negatively - Docker is a beast and provides huge advantage.
+Dont take that too negatively - Docker is a beast and provides huge advantage to every developer.
+
+## Why JWT?
+JWT offers a lot of pros and when implemented, than its really easy to use.
+Cant think of a better auth. then JWT currently.
+
+## Why Postgres + Sequelize
+We wanted SQL database, just because personal preferences, as we believe, we have better insight to relation databases.
+Postgres was chosen as it has good and reliable enums solution.
+Sequelize is for us, the best ORM now.
