@@ -63,6 +63,7 @@ These are the technologies & libraries we used, and we believe in.
 
 ## Learn More
 As we sometimes had a lot of troubles with Relay docs, we've decided to document and explain everything we've written.
+* `.env` and what it does.
 
 ## Advanced Topics
 * Local vs Docker
