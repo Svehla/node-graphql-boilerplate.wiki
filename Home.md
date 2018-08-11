@@ -6,8 +6,7 @@ Docker config, scripts, Relay structure, tests setup, jwt auth., typescript & ts
 
 * [Getting Started](#getting-started)
 * [Stack](#stack)
-* [Features](#features)
-* [Learn More](#learn-more)
+* [Learn](#learn)
 * [Advanced Topics](#advanced-topics)
 * [License](#license)
 * [Todo](#todo)
@@ -48,7 +47,9 @@ These are the technologies & libraries we used, and we believe in.
 * [Ramda + Ramda Adjunct](Stack#why-ramda--ramda-adjunct)
 * [Nodemon, Yarn](Stack#why-nodemon-yarn)
 
-## Features
+## Learn
+As we sometimes had a lot of troubles with Relay docs, we've decided to document and explain everything we've written.
+* [`.env` and what it does](Learn#env-and-what-it-does)
 * File structure
 * Docker setup, Nodemon hot reloading
 * Useful scripts
@@ -60,10 +61,6 @@ These are the technologies & libraries we used, and we believe in.
 * GraphQL error handeling and Pagination - Cursor
 * Basic CRUD
 * Magic Ramda helper utils
-
-## Learn
-As we sometimes had a lot of troubles with Relay docs, we've decided to document and explain everything we've written.
-* [`.env` and what it does](Learn#env-and-what-it-does).
 
 ## Advanced Topics
 * Local vs Docker
