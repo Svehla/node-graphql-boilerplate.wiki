@@ -39,4 +39,4 @@ Just you dont reinvent the wheel.
 
 ## Why Nodemon, Yarn?
 **Nodemon** is perfect for development -> you just can't develop comfortably without Nodemon.
-We prefer **Yarn** over npm just because some small features(that can save you sometimes).
+We prefer **Yarn** over npm just because we feel, Yarn is a little bit faster and has some small features(that can save you sometimes).
