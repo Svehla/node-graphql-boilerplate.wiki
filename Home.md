@@ -51,7 +51,7 @@ These are the technologies & libraries we used, and we believe in.
 As we sometimes had a lot of troubles with Relay docs, we've decided to document and explain everything we've written.
 * [`.env` and what it does](Learn#env-and-what-it-does)
 * File structure
-* Docker setup, Nodemon hot reloading
+* [The advatage Docker provides](Learn#the-advantage-docker-provides)
 * Useful scripts
 * Tests - Model, Integration, Coverage
 * Authentication + Authorization (Check in mutations & queries with decorators in future)
